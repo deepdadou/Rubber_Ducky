@@ -1,0 +1,13 @@
+{
+  "name": "rubber-ducky",
+  "version": "0.1.0",
+  "description": "AI Rubber Duck - Active Mentorship MCP Server",
+  "main": "dist/server.js",
+  "mcpServers": {
+    "gemini-md-mcp": {
+      "command": "node",
+      "args": ["dist/server.js"],
+      "cwd": "."
+    }
+  }
+}
